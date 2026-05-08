@@ -1,0 +1,26 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+
+# 子项目产物
+hyperframes-project/node_modules/
+hyperframes-project/.cache/
+remotion-project/node_modules/
+remotion-project/out/
+
+# 运行时生成的代码 / 视频 / 历史
+hyperframes-project/index.html
+hyperframes-project/renders/
+hyperframes-project/.thumbnails/
+remotion-project/src/Composition.tsx
+backend/history/
+
+# 本机协作配置
+.claude/
+hyperframes-project/CLAUDE.md
+hyperframes-project/AGENTS.md
+
+# 仅本机运行
+.env
+.env.local
